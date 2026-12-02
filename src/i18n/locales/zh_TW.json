@@ -971,6 +971,8 @@
       "timeout": "執行逾時"
     },
     "polling": "正在取得最新執行狀態...",
+    "pollingInterrupted": "狀態更新暫時中斷，請點選重新整理以繼續取得結果",
+    "pollingPaused": "遠端指令執行中，目前已暫停自動更新。如需確認最新進度，請手動重新整理。",
     "pollingTimeout": "執行逾時",
     "results": "執行結果",
     "savedCommand": "常用指令",
